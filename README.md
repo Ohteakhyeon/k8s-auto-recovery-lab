@@ -20,8 +20,6 @@ cd k8s-auto-recovery-lab
 
 `terraform/terraform.tfvars`를 자신의 환경에 맞게 설정합니다. 특히 EKS API 접근을 허용할 `public_access_cidrs`에 현재 공인 IP가 포함되어야 합니다.
 
-> **주의:** 자격 증명이나 비밀값이 포함된 `terraform.tfvars`는 공개 저장소에 커밋하지 마세요.
-
 ## 2. AWS EKS 인프라 구축
 
 ```powershell
